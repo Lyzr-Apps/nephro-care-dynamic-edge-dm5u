@@ -1,0 +1,17 @@
+{
+  "agent_name": "NephroCare Content Writer Agent",
+  "agent_id": "69990adde1522e8a48d1d483",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69990ab2e12ce168202f6bed",
+  "schema": {
+    "audience_insight": "string",
+    "content_outline": "string",
+    "content_type": "string",
+    "final_script": "string",
+    "optimization_suggestions": "string",
+    "platform_notes": "string"
+  }
+}

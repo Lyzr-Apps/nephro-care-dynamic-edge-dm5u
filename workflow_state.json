@@ -1,0 +1,12 @@
+{
+  "agent_ids": {
+    "NephroCare Content Writer Agent": "69990adde1522e8a48d1d483"
+  },
+  "rag_ids": {
+    "NephroCare MasterFile": "69990ab2e12ce168202f6bed"
+  },
+  "rag_names": {
+    "NephroCare MasterFile": "nephrocaremasterfilec0hs"
+  },
+  "schedules": {}
+}

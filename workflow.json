@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_writer_agent",
+      "type": "Agent",
+      "label": "NephroCare Content Writer Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "content_writer_agent"
+    }
+  ]
+}

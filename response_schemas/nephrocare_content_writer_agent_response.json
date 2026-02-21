@@ -1,0 +1,24 @@
+{
+  "agent_name": "NephroCare Content Writer Agent",
+  "agent_id": "69990adde1522e8a48d1d483",
+  "description": "Generates high-converting marketing content (ad scripts, VSLs, emails, social posts) by analyzing the NephroCare MasterFile for brand voice, audience psychology, offer positioning, and messaging angles. Outputs structured content: audience insight, outline, final script, and optimization suggestions. Adapts tone per platform and incorporates Philippine market context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "audience_insight": "string",
+    "content_outline": "string",
+    "final_script": "string",
+    "optimization_suggestions": "string",
+    "content_type": "string",
+    "platform_notes": "string"
+  },
+  "example_response": {
+    "audience_insight": "Audience Insight Summary including target profile, pain points, emotional drivers, and awareness level",
+    "content_outline": "Strategic content outline with structure selection and key points",
+    "final_script": "Complete polished marketing content adapted to the selected platform",
+    "optimization_suggestions": "Hook strength analysis, CTA recommendations, credibility boosters, and improvement tips",
+    "content_type": "The type of content generated (Meta Ad, TikTok Script, VSL, Email, Sales Page, Educational Post, Retargeting Ad)",
+    "platform_notes": "Platform-specific notes and best practices applied to this content"
+  }
+}
